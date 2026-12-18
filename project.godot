@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="my_batman"
+run/main_scene="uid://du2ecwrfwkn42"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 

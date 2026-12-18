@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://du2ecwrfwkn42"]
 
+[ext_resource type="Script" uid="uid://bbfq7bo5jq04w" path="res://scripts/batman.gd" id="1_bvnoe"]
 [ext_resource type="Texture2D" uid="uid://tnnolvvl6fk1" path="res://assets/walk.png" id="1_c8tya"]
 [ext_resource type="Texture2D" uid="uid://cntao6xmp1lcy" path="res://assets/idle.png" id="1_o0g6y"]
 
@@ -73,20 +74,23 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i8rci"]
-size = Vector2(44.675323, 57.272728)
+size = Vector2(87.11691, 145.22726)
 
 [node name="Node2D" type="Node2D" unique_id=2140419327]
+script = ExtResource("1_bvnoe")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=721097553]
-position = Vector2(-2.25, -1)
-scale = Vector2(0.89534885, 0.9777778)
+position = Vector2(105, 88)
+scale = Vector2(2, 2.185)
 sprite_frames = SubResource("SpriteFrames_u5o38")
 animation = &"idle"
-frame_progress = 0.8333453
+frame_progress = 0.49334404
 
-[node name="Area2D" type="Area2D" parent="AnimatedSprite2D" unique_id=1702286094]
+[node name="Area2D" type="Area2D" parent="." unique_id=1702286094]
+position = Vector2(-2.25, -1)
+scale = Vector2(0.89534885, 0.9777778)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D/Area2D" unique_id=1330468772]
-position = Vector2(0.27921915, 8.181817)
-scale = Vector2(0.9999999, 1)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1330468772]
+position = Vector2(116.435036, 103.295456)
+scale = Vector2(0.9999997, 1)
 shape = SubResource("RectangleShape2D_i8rci")
